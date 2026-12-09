@@ -358,7 +358,7 @@ The party ended up just buying it.
 
 #### Breakfast Atop Greystone Tower
 
-![Breakfast at the Realm Seer's table atop Greystone Tower: Allura berates a grinning Silas while Drake, the Unbound, and Jack with his pastry baskets look on, Westruun spread out below at sunrise](../Reference%20Notes/Greystone%20Tower%20Breakfast.jpg){ width="700" }
+![Breakfast at the Realm Seer's table atop Greystone Tower: Allura berates a grinning Silas while Drake and the Unbound look on and Jack brings pastries, Westruun spread out below at sunrise](../Reference%20Notes/Greystone%20Tower%20Breakfast.jpg){ width="700" }
 
 - Allura traced a sigil and teleported everyone to the **summit of Greystone Tower**. It is fully glassed in, with a solid floor to spare anyone vertigo. Star charts are etched into the glass, and telescopes and magical seeing devices point outward across the Dividing Plains and Westruun far below. "Realm Seer" may be more literal than anyone understood. One telescope seems aimed toward Whitestone.
 - The room holds a large round table for sixteen. Allura summoned **Jack**, an elderly human servant, with two baskets of fresh pastries from the bakery, and took drink orders. Drake ordered an ale: "I think I'm going to need it before the day's over. Or begun."
