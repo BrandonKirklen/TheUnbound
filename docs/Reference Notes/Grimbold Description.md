@@ -2,6 +2,8 @@
 
 ![Portrait of Grimbold in his floppy gnome-wizard cap](Grimbold.jpeg){ width="400" }
 
+**Player:** Avi
+
 **Race:** Half-gnome, half-goblin
 
 **Age:** Mid 30s

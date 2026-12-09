@@ -140,7 +140,7 @@ The next morning, with the attack expected within hours, word spread through the
 | Item | Price (gp) |
 | --- | --- |
 | **Portal to Any Plane** | 44,444 |
-| **Chronometer of Still Objects in Place** (ledger: "Time Stop") | 44,444 |
+| **Chronometer of Still Moments** (ledger: "Time Stop") | 44,444 |
 | **Dispel Magic grenade** (ledger: "Dispelling Rock") | 6,363 |
 | Coffee (×20) | 20 |
 
