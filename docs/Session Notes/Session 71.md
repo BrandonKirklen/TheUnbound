@@ -14,7 +14,7 @@ grimbold rides on tomas's back
 
 found a shatter kai in the city
 
-shadow strum
+shadow strum (later named as **Morlane Shadowstrum**, [Session 125](Session%20125.md))
 
 "By raven's grace, in shadows we quest,
 At the cliff's lofty crest, what creature's at rest?
