@@ -4,7 +4,7 @@
 
 **Days Remaining Until the Flying Cities Reach Vasselheim:** Unknown (the cities remain halted; no skirmishes or attacks as of the 18th)
 
-<!-- Written from the full session transcript (played December 29). Players: Brandon (Tomis), Daniel (Rowan), Kyle (Freya), Avi (Grimbold), plus Uriel's player; Kevin is the DM. Kyle ran Rowan until Daniel arrived partway through the planning. Avi is split across two speaker labels. No in-world date was spoken; the 18th follows from Session 125, since this session picks up at the same breakfast. -->
+<!-- Written from the full session transcript (played December 29). Players: Brandon (Tomis), Daniel (Rowan), Kyle (Freya), Avi (Grimbold), plus Uriel's player; Kevin is the DM. Kyle ran Rowan until Daniel arrived partway through the planning. Avi is split across two speaker labels. No in-world date was spoken; Brandon confirmed the 18th. -->
 
 ---
 
@@ -85,8 +85,6 @@ Attacking Iohezet aboard a flying castle is the hardest way to do it, so the par
   - Goblins hate and shun them. A village held by Iohezet's goblin alchemists would be unlikely to have a nilbog, orcs, and no goblins. The party concluded that **the Ravagers probably hold Jorenn Village**, and that the alchemists left the nilbogs behind when they split off.
 - The Ravagers' head is still **Zargath Humanbane**. Freya wanted to look in on him, but past attempts to scry him failed.
 - The party also wondered where the League of Miracles' ship is. To the best of Drake's knowledge it was last seen at the battle over the League's base, which the League won. Grimbold suggested asking the Ashari of Terrah, then the dwarves of Kraghammer. Both are underground.
-
-<!-- The DM said the party killed Warleader Grikfell, which matches Session 40. Session 125 says he "was not among the fallen" after the Ravagers' last attack. -->
 
 #### Grimbold's Plan: Send Grimcold
 
@@ -193,7 +191,7 @@ Attacking Iohezet aboard a flying castle is the hardest way to do it, so the par
 >
 > Freya: "I've already been in prison for being near the scene of a crime. I don't really want to push that any further."
 
-<!-- The Delving Solutions partner was not named; the DM couldn't find the name at the table. Possibly Dugan (Session 122). -->
+<!-- The Delving Solutions partner was not named; the DM couldn't find the name at the table. -->
 
 - Grimbold tried to scry **Scanlan**. Something shields him from divination.
 - At Rowan's suggestion, Tomis sent to **Kaylee** in Whitestone, asking whether they'd heard anything of the Nagpa. Not since the party killed one a few days ago.
@@ -212,13 +210,13 @@ Attacking Iohezet aboard a flying castle is the hardest way to do it, so the par
   - A meadow of beautiful flowers with hidden thorns, all facing the same way, toward a pond.
   - On the far side, a dome of brambles like the one in the Shadowfell, with an arched tunnel growing out of it.
   - In front of it, **hundreds of redcaps** in blood-drenched iron boots, and behind them a line of elves with spears, not unlike Rowan. All of them faced the brambles, braced for something to come through.
-  - Nintra, walking with a fox-skinned man eight or nine feet tall who carried an enormous flamberge. The fox's head was peeled back like a hood from an ordinary elven face. She called him **Hyrsam**.
+  - Nintra, walking with a fox-skinned man eight or nine feet tall who carried an enormous flamberge. The fox's head was peeled back like a hood from an ordinary elven face. She called him **Hrysam**.
 
-> Hyrsam: "They'll come through hungry. The dead always do."
+> Hrysam: "They'll come through hungry. The dead always do."
 >
 > Nintra: "Oh, it's fine, let them. How many of them could have really died in one little battle?"
 >
-> Hyrsam: "Will we need the flask?"
+> Hrysam: "Will we need the flask?"
 >
 > Nintra: "No, I think we can save him for a more opportune moment."
 
@@ -231,11 +229,11 @@ Attacking Iohezet aboard a flying castle is the hardest way to do it, so the par
 - She later thawed it with a flask of viscous gray liquid that no one recognized.
 - The fox-skinned man fits the "gentleman in fox skin" from Morlane's verse in [Session 125](Session%20125.md).
 
-<!-- The DM spelled the fox-skinned man's name aloud as "Hrysam." "Hyrsam" follows Session 67, where Leona met an archfey of that name, described there as an 8-foot satyr with a fiddle. -->
+<!-- Spelling "Hrysam" is the DM's, confirmed by Brandon. Session 67, where Leona met an archfey of that name, describes him as an 8-foot satyr with a fiddle. -->
 
 #### Leona's Name
 
-- **The name Hyrsam** stirred something. Uriel (History 13) and Grimbold (History 16) recalled Pharra telling the story of her pact and how she felt tricked into it. Hyrsam and Trixie were both part of it.
+- **The name Hrysam** stirred something. Uriel (History 13) and Grimbold (History 16) recalled Pharra telling the story of her pact and how she felt tricked into it. Hrysam and Trixie were both part of it.
 - For Tomis, the cracks that opened at the homecoming party gave way. He made another Charisma save, with Rowan's aura, and got a **29**. The magic that had erased **Leona Deplace** from his mind broke. The iron flask had been Leona's.
 
 > Tomis: "I'm remembering something from a previous party member, Leona, who might be the one that got them that flask. I can't remember who was in it. But there's something screwy with my memory here."
@@ -316,7 +314,7 @@ Attacking Iohezet aboard a flying castle is the hardest way to do it, so the par
 
 ### NPCs
 
-- **Hyrsam**: fox-skinned fae of the Unseelie Court with a flamberge, walking at Nintra's side. Tied to Leona's pact.
+- **Hrysam**: fox-skinned fae of the Unseelie Court with a flamberge, walking at Nintra's side. Tied to Leona's pact.
 - **Artagan, the Traveler**: archfey, held in the iron flask Leona gave Nintra ([Session 102](Session%20102.md)).
 - **The false Leona**: travels with Aei'Tu under the stolen name, and likely serves Nintra.
 - **Joptic Thimble**: alive and captive in Jorenn Village, probably held by the Ravagers.
