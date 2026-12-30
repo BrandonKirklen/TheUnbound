@@ -16,14 +16,14 @@ Recap
 Start of Session
 
 - Leona threw up a bit when her memory comes back
-- Hyrsam was also a central topic, someone in the fey who was outside of both the unsealy and sealy court
-- "Trixie" says Hyrsam will help her
+- Hrysam was also a central topic, someone in the fey who was outside of both the unsealy and sealy court
+- "Trixie" says Hrysam will help her
 - Started to exit from the meadows and woods, into a more quite area of the feywilds
-- Found a small hovel between the two worlds where Leona met Hyrsam
-- Hyrsam is a 8" sayter, fiddle, and quick
+- Found a small hovel between the two worlds where Leona met Hrysam
+- Hrysam is a 8" sayter, fiddle, and quick
 - "Trixie" explained that Aietue was in danger and that Leona wanted to help you. He was an archfey that could potentially help her
 - He asked if Leona was committed to this
-- Hyrsam transformed into a fairy looking woman in a stone circle
+- Hrysam transformed into a fairy looking woman in a stone circle
 
 ￼
 
